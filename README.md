@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 亚马逊选品工作台 · 粉丝体验版
 
+## Cross-Border Lige · Amazon Product Selection Workbench — Lite Edition
+
 选品工作台体验版。
 
 打开 `index.html` 即可使用，无需安装。
